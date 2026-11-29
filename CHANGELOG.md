@@ -8,20 +8,23 @@ for published releases.
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-11-29
+
 ### Changed
 
-- Require ESPHome 2026.11.0. ESPHome 2026.11 made `relation` mandatory for
-  `esphome: devices:` entries, so the station sub-device now declares
-  `relation: via`. Users on ESPHome 2026.7 through 2026.10 can continue to use
-  release 0.2.1.
+- **Breaking change:** Require ESPHome 2026.11.0 or newer.
+  Users running ESPHome 2026.7 through 2026.10 should
+  remain on release 0.2.1.
+- Update the CI ESPHome dependency to 2026.11.1.
+- Update linting and testing dependencies.
 
 ### Fixed
 
+- Restore compatibility with ESPHome 2026.11 by declaring
+  the ALLPOWERS station sub-device with `relation: via`.
 - Replace the removed `format_hex_pretty` helper with
-  `format_hex_pretty_to` in the notification and transport debug logs. The
-  replacement helper is already available in ESPHome 2026.7.2, so this part
-  of the change is backward compatible.
-- Bump the CI ESPHome pin to 2026.11.0 so the supported version is exercised.
+  `format_hex_pretty_to` in notification and transport
+  debug logs.
 
 ## [0.2.1] - 2026-07-24
 
