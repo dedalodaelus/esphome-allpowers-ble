@@ -117,11 +117,12 @@ bool AllpowersBLETransport::write_transport_frame_(uint8_t *data, size_t length,
 
 #ifdef ESPHOME_LOG_HAS_DEBUG
   {
-      std::string hex(length * 3, '\0');
+    std::string hex(length * 3, '\0');
     format_hex_pretty_to(hex.data(), hex.size(), data, length);
     ESP_LOGD(TAG, "Writing %s frame: %s", description, hex.c_str());
   }
 #endif
+
   const esp_err_t result =
       esp_ble_gattc_write_char(this->parent()->get_gattc_if(), this->parent()->get_conn_id(), this->write_handle_,
                                static_cast<uint16_t>(length), data, write_type, ESP_GATT_AUTH_REQ_NONE);

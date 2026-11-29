@@ -81,7 +81,7 @@ same status frame format. See [`docs/compatibility.md`](docs/compatibility.md).
 ESP32-S3 is the recommended general-purpose target. A classic ESP32 also works. ESP32-C6 does not
 provide a specific advantage for this protocol.
 
-**ESPHome compatibility:** Release `0.3.0` requires ESPHome `2026.11.0` or newer. Users running ESPHome > 2026.7 through 2026.10 should remain on release `0.2.1`.
+**ESPHome compatibility:** Release `0.3.0` requires ESPHome `2026.11.0` or newer. Users running ESPHome 2026.7 through 2026.10 should remain on release `0.2.1`.
 
 ## Repository layout
 
