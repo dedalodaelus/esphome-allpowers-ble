@@ -25,6 +25,9 @@ for published releases.
 - Replace the removed `format_hex_pretty` helper with
   `format_hex_pretty_to` in notification and transport
   debug logs.
+- Avoid unnecessary memory allocations and hexadecimal
+  formatting when the corresponding BLE logging level
+  is disabled at compile time.
 
 ## [0.2.1] - 2026-07-24
 
@@ -276,6 +279,8 @@ for published releases.
 - Document that the optional ESPHome web server should use digest authentication
   rather than basic authentication.
 
-[Unreleased]: https://github.com/dedalodaelus/esphome-allpowers-ble/compare/0.2.0...devel
-[0.1.0]: https://github.com/dedalodaelus/esphome-allpowers-ble/compare/0.1.0...0.2.0
+[Unreleased]: https://github.com/dedalodaelus/esphome-allpowers-ble/compare/0.3.0...devel
+[0.3.0]: https://github.com/dedalodaelus/esphome-allpowers-ble/compare/0.2.1...0.3.0
+[0.2.1]: https://github.com/dedalodaelus/esphome-allpowers-ble/compare/0.2.0...0.2.1
 [0.2.0]: https://github.com/dedalodaelus/esphome-allpowers-ble/compare/0.1.0...0.2.0
+[0.1.0]: https://github.com/dedalodaelus/esphome-allpowers-ble/releases/tag/0.1.0
