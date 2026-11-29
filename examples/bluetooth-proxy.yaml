@@ -38,7 +38,7 @@ external_components:
   - source:
       type: git
       url: https://github.com/dedalodaelus/esphome-allpowers-ble
-      ref: 0.2.1
+      ref: 0.3.0
     components:
       - allpowers_ble
 
@@ -47,7 +47,7 @@ packages:
   # allocation above reserves one connection for the power station.
   allpowers_station:
     url: https://github.com/dedalodaelus/esphome-allpowers-ble
-    ref: 0.2.1
+    ref: 0.3.0
     files:
       - path: packages/allpowers_ble.yaml
         vars:

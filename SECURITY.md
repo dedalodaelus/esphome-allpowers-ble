@@ -6,8 +6,8 @@ Security fixes are provided for the latest release series only.
 
 | Version | Supported |
 | --- | --- |
-| 0.2.x | Yes |
-| < 0.2.0 | No |
+| 0.3.x | Yes |
+| < 0.3.0 | No |
 | Development branches | Best effort |
 
 Users should reproduce a suspected vulnerability with the latest tagged release

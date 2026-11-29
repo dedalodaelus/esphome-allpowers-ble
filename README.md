@@ -81,6 +81,8 @@ same status frame format. See [`docs/compatibility.md`](docs/compatibility.md).
 ESP32-S3 is the recommended general-purpose target. A classic ESP32 also works. ESP32-C6 does not
 provide a specific advantage for this protocol.
 
+**ESPHome compatibility:** Release `0.3.0` requires ESPHome `2026.11.0` or newer. Users running ESPHome 2026.7 through 2026.10 should remain on release `0.2.1`.
+
 ## Repository layout
 
 ```text
@@ -96,14 +98,14 @@ home_assistant/              Optional unavailable-state wrapper switches
 
 ```yaml
 external_components:
-  - source: github://dedalodaelus/esphome-allpowers-ble@0.2.1
+  - source: github://dedalodaelus/esphome-allpowers-ble@0.3.0
     components:
       - allpowers_ble
 
 packages:
   allpowers_station:
     url: https://github.com/dedalodaelus/esphome-allpowers-ble
-    ref: 0.2.1
+    ref: 0.3.0
     files:
       - path: packages/allpowers_ble.yaml
         vars:
@@ -121,7 +123,7 @@ allpowers_station_mac: "AA:BB:CC:DD:EE:FF"
 The public package contains no secret lookups of its own. Passing a local secret through package
 variables keeps the device address outside the repository.
 
-The default installation is pinned to release `0.2.1`. Source updates are therefore deliberate instead of following the moving `main` branch. To upgrade, review the release notes and migration guide, change both references to the same newer release, compile, and validate telemetry and controls on the exact station model and firmware. To roll back, restore the previous release number in both references and compile again.
+The default installation is pinned to release `0.3.0`. Source updates are therefore deliberate instead of following the moving `main` branch. To upgrade, review the release notes and migration guide, change both references to the same newer release, compile, and validate telemetry and controls on the exact station model and firmware. To roll back, restore the previous release number in both references, ensure that the ESPHome version is compatible with that release, and compile again.
 
 Complete configurations are provided in:
 
